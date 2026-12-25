@@ -1,0 +1,18 @@
+[
+  {
+    "observation": 2,
+    "source_url": "https://events.example.test/unavailable",
+    "captured_at": "2026-12-25T12:00:00Z",
+    "reason": "unaccepted_observation"
+  },
+  {
+    "source_url": "https://events.example.test/list",
+    "source_row": 3,
+    "reason": "explicit_offset_required"
+  },
+  {
+    "source_url": "https://events.example.test/list",
+    "source_row": 4,
+    "reason": "missing_time"
+  }
+]

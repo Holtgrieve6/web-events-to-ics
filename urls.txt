@@ -1,0 +1,2 @@
+# Replace with one to twenty approved final direct-return page URLs.
+https://example.com/

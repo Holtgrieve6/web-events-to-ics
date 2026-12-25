@@ -1,0 +1,10 @@
+{
+  "name": "web-events-to-ics",
+  "description": "Turn approved event pages into an iCalendar feed with explicit date semantics, stable UIDs, source evidence and review records.",
+  "topics": [
+    "icalendar",
+    "python",
+    "events",
+    "data-quality"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "mode": "demo",
+  "pages": [
+    {
+      "captured_at": "2026-12-25T12:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "format": "html",
+      "source_url": "https://events.example.test/list",
+      "path": "events.html"
+    },
+    {
+      "captured_at": "2026-12-25T12:00:00Z",
+      "status": "failed",
+      "success": false,
+      "http_status": 503,
+      "truncated": false,
+      "format": "html",
+      "source_url": "https://events.example.test/unavailable"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "event_id": "workshop",
+    "url": "https://events.example.test/workshop",
+    "title": "Cedar tools workshop; notes, examples and a deliberately long title for verifying UTF-8 line folding with café and résumé text",
+    "all_day": false,
+    "start": "2027-01-14T17:00:00+00:00",
+    "end": "2027-01-14T18:30:00+00:00",
+    "uid": "32b0096698ca3252b45b7c399b878cdc1eb50deb0d2217a0896fa8a1d88dd0ae@web-events-to-ics",
+    "source_url": "https://events.example.test/list",
+    "captured_at": "2026-12-25T12:00:00Z",
+    "source_row": 1
+  },
+  {
+    "event_id": "open-day",
+    "url": "https://events.example.test/open-day",
+    "title": "Fictional open day",
+    "all_day": true,
+    "start": "2027-01-21",
+    "end": "2027-01-22",
+    "uid": "912cefb5cfcfde59ab7fcd347cd01f8c495dcb6998c5a3968a89ab021b972d15@web-events-to-ics",
+    "source_url": "https://events.example.test/list",
+    "captured_at": "2026-12-25T12:00:00Z",
+    "source_row": 2
+  }
+]

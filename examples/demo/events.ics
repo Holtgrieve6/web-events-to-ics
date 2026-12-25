@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Original Web Events Example//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+SUMMARY:Cedar tools workshop\; notes\, examples and a deliberately long ti
+ tle for verifying UTF-8 line folding with café and résumé text
+DTSTART:20270114T170000Z
+DTEND:20270114T183000Z
+DTSTAMP:20261225T120000Z
+UID:32b0096698ca3252b45b7c399b878cdc1eb50deb0d2217a0896fa8a1d88dd0ae@web-e
+ vents-to-ics
+URL:https://events.example.test/workshop
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fictional open day
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+DTSTAMP:20261225T120000Z
+UID:912cefb5cfcfde59ab7fcd347cd01f8c495dcb6998c5a3968a89ab021b972d15@web-e
+ vents-to-ics
+URL:https://events.example.test/open-day
+END:VEVENT
+END:VCALENDAR
